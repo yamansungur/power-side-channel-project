@@ -15,7 +15,6 @@ The project is in the validation and planning phase. The first technical milesto
 ## Repository Structure
 - `README.md` — project overview and execution information
 - `SPRINT1.md` — current sprint plan and research validation
-- `TEAM.md` — team roles and communication information
 - `requirements.txt` — Python analysis dependencies
 - `docs/` — project evidence and documentation added during the sprint
 
