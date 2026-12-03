@@ -1,0 +1,7 @@
+# Output capacitance mismatch experiment
+
+Run `python -m pip install numpy matplotlib` then `python analyze_mismatch.py` from this directory. The data folder contains the 24 original ViVA current exports; cadence contains the six supplied screenshots. The script validates key/capacitance headers and waveform time ranges and generates the figures and mismatch_results.csv.
+
+Both designs use a 1 V supply, fixed Z load of 1 fF, and Zbar load of 1, 1.05, 1.1, 1.2, 1.5 or 2 fF. Mismatch is (C_Zbar-C_Z)/C_Z times 100%. The same two input transitions and key values are used for both designs. Current drawn is the negative of exported V0/PLUS current. Leakage is the absolute difference of linearly interpolated currents integrated on the union of time samples, with zero crossings included; edge windows are 4.9–5.5 ns and 14.9–15.5 ns. Mean leakage equally weights both edges. Reduction is relative to dual-output CMOS at the same mismatch. Net supply energy is the signed current integral times 1 V; input-source energy is excluded. Average power covers 0–20 ns.
+
+This sweep varies only external capacitance in one direction, simultaneously increasing total load. It does not establish sensitivity to transistor mismatch, process, voltage or temperature, or layout parasitics. Voltage exports were not supplied for these runs; delay and correctness for every mismatch condition are not independently verified from the CSVs. No attack validation or numerical convergence check has been performed. The nominal values reproduce the prior experiment to the displayed precision.

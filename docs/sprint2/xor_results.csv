@@ -1,0 +1,20 @@
+metric,input_edge,key,value,unit
+leakage_indicator,rising,0 vs 1,0.660031776,fC
+net_supply_energy,rising,0,1.54786695,fJ
+window_average_power,rising,0,2.57977825,uW
+propagation_delay,rising,0,61.5028715,ps
+net_supply_energy,rising,1,1.67325045,fJ
+window_average_power,rising,1,2.78875075,uW
+propagation_delay,rising,1,111.379391,ps
+leakage_indicator,falling,0 vs 1,1.68375699,fC
+net_supply_energy,falling,0,1.0233923,fJ
+window_average_power,falling,0,1.70565383,uW
+propagation_delay,falling,0,63.8941837,ps
+net_supply_energy,falling,1,2.5879236,fJ
+window_average_power,falling,1,4.313206,uW
+propagation_delay,falling,1,100.545156,ps
+full_run_average_power,0–20 ns,0,0.129675725,uW
+mean_propagation_delay,both,0,62.6985276,ps
+full_run_average_power,0–20 ns,1,0.217593003,uW
+mean_propagation_delay,both,1,105.962274,ps
+transistor_count,both,both,16,transistors
